@@ -1,0 +1,6 @@
+{
+  "prompt": "YOUR EXACT DALLE-3 PROMPT HERE",
+  "model": "DALL-E 3",
+  "concept": "gradient descent",
+  "metaphor": "Dried riverbeds trace steepest-descent paths down a hillside; mid-slope basins where water pooled and evaporated map to local minima where optimization stalls."
+}
